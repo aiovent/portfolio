@@ -4,7 +4,8 @@
     "canbus-analyzer",
     "test-manager-dashboard",
     "hil-test-orchestrator",
-    "safety-case-kit"
+    "safety-case-kit",
+    "ecu-software-core"
   ],
   "applications": [
     "1440678e09e8",
