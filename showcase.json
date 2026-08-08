@@ -5,10 +5,6 @@
     "test-manager-dashboard",
     "hil-test-orchestrator"
   ],
-  "applications": [
-    "2b54a1b9d561"
-  ],
-  "published_applications": [
-    "2b54a1b9d561"
-  ]
+  "applications": [],
+  "published_applications": []
 }
