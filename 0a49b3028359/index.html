@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Embedded Softwareentwicklung für industrielle Automatisierung mit KI — skill coverage</title>
+<style>
+:root {
+  --bg: #ffffff; --fg: #16181d; --muted: #5b6472; --line: #e3e7ee;
+  --accent: #1f5fd6; --ok-bg: #e7f6ec; --ok-fg: #15803d;
+  --part-bg: #fff7e0; --part-fg: #9a6700; --gap-bg: #f3f4f6; --gap-fg: #4b5563;
+  --card: #f8fafc;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1116; --fg: #e6e8ee; --muted: #9aa3b2; --line: #262b36;
+    --accent: #7aa7ff; --ok-bg: #10301d; --ok-fg: #6ee7a0;
+    --part-bg: #33270a; --part-fg: #f0c674; --gap-bg: #1b1f27; --gap-fg: #9aa3b2;
+    --card: #161a22;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 72px; }
+header { border-bottom: 2px solid var(--fg); padding-bottom: 18px; margin-bottom: 28px; }
+h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: -0.01em; }
+h2 { font-size: 1.15rem; margin: 34px 0 12px; }
+.sub { color: var(--muted); margin: 0; }
+a { color: var(--accent); }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.95rem; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+.ok { background: var(--ok-bg); color: var(--ok-fg); }
+.part { background: var(--part-bg); color: var(--part-fg); }
+.gap { background: var(--gap-bg); color: var(--gap-fg); }
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--card); }
+.card h3 { margin: 0 0 6px; font-size: 1rem; }
+.card p { margin: 0 0 10px; color: var(--muted); font-size: 0.9rem; }
+.topics { display: flex; flex-wrap: wrap; gap: 5px; }
+.topics span { font-size: 0.72rem; padding: 2px 7px; border: 1px solid var(--line); border-radius: 5px; color: var(--muted); }
+.note { background: var(--card); border-left: 3px solid var(--accent); padding: 12px 16px; border-radius: 0 8px 8px 0; color: var(--muted); font-size: 0.92rem; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Embedded Softwareentwicklung für industrielle Automatisierung mit KI</h1>
+<p class="sub">Skill coverage — 1 of 7 published requirements proven by code</p>
+</header>
+<div class="note">Each requirement below links to a repository you can read. Requirements not proven here are backed by professional experience described in the CV rather than by public code. Requirements marked as gaps are ones neither this portfolio nor the CV evidences; they are listed so you can weigh them.</div>
+<h2>Requirement coverage</h2>
+<div class="table-scroll"><table><thead><tr><th>Requirement</th><th>Status</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Automatisierung</td><td><span class="tag gap">Not evidenced here</span></td><td><span class="sub">—</span></td></tr>
+<tr><td>Feldbus</td><td><span class="tag gap">Not evidenced here</span></td><td><span class="sub">—</span></td></tr>
+<tr><td>Embedded C++</td><td><span class="tag part">Related evidence</span></td><td><a href="https://github.com/aiovent/ecu-software-core">ecu-software-core</a><br><span class="sub">demonstrates Embedded Systems</span></td></tr>
+<tr><td>Embedded Systems</td><td><span class="tag ok">Proven</span></td><td><a href="https://github.com/aiovent/ecu-software-core">ecu-software-core</a></td></tr>
+<tr><td>Embedded Betriebssysteme</td><td><span class="tag gap">Not evidenced here</span></td><td><span class="sub">—</span></td></tr>
+<tr><td>Embedded Software</td><td><span class="tag part">Related evidence</span></td><td><a href="https://github.com/aiovent/ecu-software-core">ecu-software-core</a><br><span class="sub">demonstrates Embedded Systems</span></td></tr>
+<tr><td>Embedded Coder</td><td><span class="tag gap">Not evidenced here</span></td><td><span class="sub">—</span></td></tr>
+</tbody></table></div>
+<h2>Repositories</h2><div class="cards">
+<div class="card"><h3><a href="https://github.com/aiovent/ecu-software-core">ECU Software Core (C)</a></h3><p>A layered ECU software stack in portable C11 with a Python generator side: a table-driven state machine whose transition table and UML diagram are generated from one model, a cooperative tick scheduler with deadline monitoring, Q15 saturating maths with an anti-windup PI controller, and ISO 26262-6 program-flow monitoring proven by fault injection.</p><div class="topics"><span>C</span><span>Embedded Systems</span><span>Python</span><span>Unit Testing</span></div></div>
+</div>
+<footer>Prepared 2026-08-10</footer>
+</div>
+</body>
+</html>
